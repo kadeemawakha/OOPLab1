@@ -129,7 +129,6 @@
     <ClCompile Include="..\OOPLab1\Q3.cpp" />
     <ClCompile Include="..\OOPLab1\Q4.cpp" />
     <ClCompile Include="..\OOPLab1\Q5.cpp" />
-    <ClCompile Include="OOPLabAssignment1.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\OOPLab1\.gitignore" />
